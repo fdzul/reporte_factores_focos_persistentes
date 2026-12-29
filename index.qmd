@@ -1,0 +1,226 @@
+---
+title: "Factores demográficos, climáticos y antropogénicos asociados a los focos de transmisión persistente de dengue"
+subtitle: "Felipe Antonio Dzul Manzanilla | CVU 165957"
+author:
+  - name: "Felipe Antonio Dzul Manzanilla"
+    orcid: "0000-0002-2085-9141"
+    email: "felipe.dzul.m@gmail.com"
+    affiliations:
+      - name: "Instituto Nacional de Salud Pública, Centro de Investigación en Sistemas de Salud"
+        city: "Cuernavaca, Morelos"
+        country: "México"
+date: last-modified
+lang: es
+crossref:
+  tbl-title: "Cuadro"
+  tbl-prefix: "Cuadro"
+format:
+  html:
+    theme: flatly
+    title-block-banner: true
+    toc: true
+    toc-location: right
+    toc-depth: 2
+    number-sections: true
+    embed-resources: true
+  docx:
+    toc: false
+    number-sections: true
+  pdf:
+    number-sections: true
+    papersize: letter
+    geometry:
+      - margin=2.5cm
+---
+
+# Introducción
+
+La transmisión persistente del dengue hace referencia a la transmisión que se ha mantenido durante una ventana temporal larga en una unidad de análisis espacial, como una localidad, una AGEB o una celda hexagonal. En las áreas endémicas, la Organización Panamericana de la Salud recomienda usar, de preferencia, datos de más de cinco años ([OPS, 2019](https://iris.paho.org/handle/10665.2/51654)). En las áreas con transmisión reciente, así como en las no endémicas, no existe un criterio establecido, pero puede usarse como mínimo una ventana de un año.
+
+Los focos de transmisión persistente son las áreas de una ciudad donde los casos de dengue se concentran de manera repetida a lo largo de los años. En México, estos focos ya se han identificado con análisis espaciales de los datos de vigilancia epidemiológica ([Dzul-Manzanilla et al., 2021](https://doi.org/10.1016/S2542-5196(21)00030-9)). Como los focos se repiten en brotes posteriores ([Bisanzio et al., 2018](https://doi.org/10.1371/journal.pntd.0006298); [Dzul-Manzanilla et al., 2021](https://doi.org/10.1016/S2542-5196(21)00030-9); [Queiroz y Medronho, 2022](https://doi.org/10.1371/journal.pone.0273980)), señalan dónde se espera que la transmisión persista y dónde implementar el manejo integrado de *Aedes*. El paso siguiente es identificar qué factores demográficos, climáticos y antropogénicos se asocian a ellos, para entender por qué la transmisión persiste en unas áreas y no en otras.
+
+# Actividad
+
+Identificar los factores demográficos, climáticos y antropogénicos asociados a los focos de transmisión persistente de dengue.
+
+# Producto
+
+Artículos publicados, borradores de artículos científicos y memorias de congreso. La actividad corresponde a la meta de identificar los factores asociados a los focos de transmisión y genera conocimiento en la línea de investigación "Enfermedades Infecciosas, Parasitarias y Transmitidas por Vector" del INSP.
+
+# Objetivo
+
+Demostrar la participación del Dr. Felipe Antonio Dzul Manzanilla en la generación de conocimiento científico en salud pública, principalmente sobre los factores demográficos, climáticos y antropogénicos asociados a la transmisión del dengue en México, en la línea de investigación institucional "Enfermedades Infecciosas, Parasitarias y Transmitidas por Vector". Como productos se presentan artículos publicados, borradores de artículos científicos y memorias de congreso, incluido un trabajo sobre el acceso a las unidades de cuidados intensivos en la Ciudad de México.
+
+# Material y métodos
+
+El producto comprometido es el borrador de un artículo sobre los factores demográficos, climáticos y antropogénicos asociados a los focos de transmisión persistente de dengue. Su avance es el borrador "Aplicación de modelos de aprendizaje automático para la predicción del dengue en ciudades endémicas de México", que analiza estos factores con los casos del brote de 2008–2009. Además, se presentan otros 12 trabajos en los que el Dr. Felipe Antonio Dzul Manzanilla participó como autor durante el periodo. En total son 13: seis publicados (tres artículos y tres memorias de congreso) y siete borradores.
+
+Cuatro borradores son los más cercanos a la actividad. Tres analizan la relación del dengue con variables climáticas, demográficas y antropogénicas: la predicción de casos en ciudades endémicas, el riesgo de transmisión en el área no endémica y el riesgo potencial en la Zona Metropolitana de la Ciudad de México. El cuarto estudia la sincronía espacial del dengue e identifica los municipios que fueron puntos calientes en los cuatro últimos brotes.
+
+De cada trabajo se presenta el título, la portada con los autores y el link. Los trabajos publicados se enlazan a la revista o a la memoria del congreso, y los borradores, a su archivo PDF.
+
+# Resultados
+
+El @tbl-trabajos resume los 13 trabajos, en el orden en que se presentan, con su tipo, su estado y su relación con la actividad.
+
+| No. | Trabajo | Tipo y estado | Relación con la actividad |
+|:---:|:-------------|:--------|:-------------|
+| 1 | Islas de calor urbano: el refugio del vector del dengue (*Aedes aegypti*) | Artículo publicado, *Agro-Divulgación*, 2026 | Parcial: temperatura superficial y presencia del vector |
+| 2 | ¿Dengue en la Zona Metropolitana de la Ciudad de México? | Artículo publicado, *Ciencia*, 2026 | Parcial: vector, casos importados y posibilidad de transmisión local |
+| 3 | Manejo integrado de *Aedes* en México | Artículo publicado, *Ciencia*, 2026 | Parcial: escenarios operativos de la transmisión |
+| 4 | deneggs: un paquete en R para el análisis espacial del vector del dengue | Memoria de congreso, 2026 | Parcial: hotspots de la abundancia de huevos del vector |
+| 5 | *Aedes albopictus* en Acapulco, Guerrero, México | Memoria de congreso, 2026 | Indirecta: presencia de un vector secundario |
+| 6 | Predicción del dengue en ciudades endémicas de México | Borrador (reporte técnico), 2026 | Directa: variables climáticas, poblacionales, socioeconómicas y huella humana |
+| 7 | Riesgo de transmisión del dengue en el área no endémica de México | Borrador, 2026 | Directa: altitud, clima, población y huella humana |
+| 8 | Riesgo potencial de transmisión del dengue en la Zona Metropolitana de la Ciudad de México | Borrador, 2026 | Directa: nueve variables ambientales y sociodemográficas |
+| 9 | Acceso a las unidades de cuidados intensivos en la Ciudad de México | Borrador, 2026 | Otro tema de salud pública |
+| 10 | Sincronía espacial del dengue en México, 2008–2025 | Borrador, 2026 | Directa: municipios que fueron puntos calientes en los cuatro últimos brotes |
+| 11 | Detección y medición de tumores en la tortuga verde con YOLOv8 | Memoria de congreso, 2026 | Otro tema: aprendizaje automático en fauna marina |
+| 12 | Nuevos registros de *Culicoides* en Michoacán | Borrador, 2026 | Indirecta: vectores del virus Oropouche |
+| 13 | Hospitalizaciones por violencia familiar contra mujeres en México, 2003-2023 | Borrador, 2026 | Otro tema de salud pública; usa el análisis de hotspots y su persistencia |
+
+: Trabajos científicos presentados y su relación con la actividad. {#tbl-trabajos}
+
+## Islas de calor urbano: el refugio del vector del dengue (*Aedes aegypti*)
+
+### Portada
+
+![](portadas/01_islas_calor.png){fig-align="center" width=80%}
+
+### Link
+
+[Agro-Divulgación, 6(1)](https://doi.org/10.54767/ad.v6i1.633)
+
+## ¿Dengue en la Zona Metropolitana de la Ciudad de México? Evidencias y preguntas sobre la posibilidad de transmisión local
+
+### Portada
+
+![](portadas/02_dengue_zmcm.png){fig-align="center" width=80%}
+
+### Link
+
+[Revista *Ciencia*, volumen 77, número 3](https://www.revistaciencia.amc.edu.mx/index.php/vol-77-numero-3/425-el-dengue-una-amenaza-global/1294-dengue-en-la-zona-metropolitana-de-la-ciudad-de-mexico-evidencias-y-preguntas-sobre-la-posibilidad-de-transmision-local)
+
+## Manejo integrado de *Aedes* en México
+
+### Portada
+
+![](portadas/03_manejo_integrado.png){fig-align="center" width=80%}
+
+### Link
+
+[Revista *Ciencia*, volumen 77, número 3](https://www.revistaciencia.amc.edu.mx/index.php/vol-77-numero-3/425-el-dengue-una-amenaza-global/1293-manejo-integrado-de-aedes-en-mexico)
+
+## deneggs: un paquete en R para el análisis espacial del vector del dengue
+
+### Portada
+
+![](portadas/04_deneggs.png){fig-align="center" width=80%}
+
+### Link
+
+[PDF del trabajo](pdf/EM_2026_dzul_manzanilla.pdf)
+
+[Memoria de resúmenes del LXI Congreso Nacional de Entomología](https://www.acaentmex.org/files/MEMORIA-FINAL-LXI-CONG-AEM-08AGO2026-OK.pdf), páginas 444–449
+
+## *Aedes albopictus* (Skuse, 1894) en Acapulco, Guerrero, México
+
+### Portada
+
+![](portadas/05_albopictus.png){fig-align="center" width=80%}
+
+### Link
+
+[PDF del trabajo](pdf/EM_2026b_dzul_manzanilla.pdf)
+
+[Memoria de resúmenes del LXI Congreso Nacional de Entomología](https://www.acaentmex.org/files/MEMORIA-FINAL-LXI-CONG-AEM-08AGO2026-OK.pdf), páginas 450–455
+
+## Aplicación de modelos de aprendizaje automático para la predicción del dengue en ciudades endémicas de México
+
+### Portada
+
+![](portadas/06_ciudades_endemicas.png){fig-align="center" width=70%}
+
+### Link
+
+[PDF del borrador](pdf/ReporteTecnico_Brote1.pdf)
+
+## Prediction of the Risk of Dengue Transmission in the Non-Endemic Area of Mexico
+
+### Portada
+
+![](portadas/07_area_no_endemica.png){fig-align="center" width=70%}
+
+### Link
+
+[PDF del borrador](pdf/manuscript_viruses_en_14_dic_2026.pdf)
+
+## Mapping the Potential Risk of Dengue Transmission in the Metropolitan Area of Mexico City
+
+### Portada
+
+![](portadas/08_riesgo_zmcm.png){fig-align="center" width=80%}
+
+### Link
+
+[PDF del borrador](pdf/CDMx-15dic2026.pdf)
+
+## Assessment of inequity of access to intensive care units in Mexico City
+
+### Portada
+
+![](portadas/09_uci.png){fig-align="center" width=80%}
+
+### Link
+
+[PDF del borrador](pdf/20260904_Final_manuscript.pdf)
+
+## Sincronía espacial del dengue y su decaimiento con la distancia en México, 2008–2025
+
+### Portada
+
+![](portadas/10_sincronia.png){fig-align="center" width=80%}
+
+### Link
+
+[PDF del borrador](pdf/reporte_objetivo1_sincronia_es.pdf)
+
+## YoloV8 for the Detection and Measurement of Fibropapilomatosis Tumors in Chelonia Mydas
+
+### Portada
+
+![](portadas/11_yolov8.png){fig-align="center" width=80%}
+
+### Link
+
+[PDF del trabajo](pdf/Benjamin_Mendoza_Paper_BAI26-546.pdf)
+
+[IEEE Xplore, 11th International Conference on Big Data Analytics (ICBDA)](https://ieeexplore.ieee.org/document/11762971)
+
+## New records of *Culicoides* from Michoacán, including the first record of *Culicoides* (*Haematomyidium*) *peruvianus* Felippe-Bauer, 2003 from México
+
+### Portada
+
+![](portadas/12_culicoides.png){fig-align="center" width=80%}
+
+### Link
+
+[PDF del borrador](pdf/Culicoides_Michoacan_V3.pdf)
+
+## Hospitalizaciones por violencia familiar contra mujeres: análisis espacio temporal en México, 2003-2023
+
+### Portada
+
+![](portadas/13_violencia.png){fig-align="center" width=80%}
+
+### Link
+
+[PDF del borrador](pdf/201126_ViolenciaGREA.pdf)
+
+# Conclusión
+
+El Dr. Felipe Antonio Dzul Manzanilla participó como autor en 13 trabajos científicos, seis publicados y siete en borrador. Diez tratan del dengue y otras enfermedades transmitidas por vector o de sus vectores; los otros tres abordan el acceso a las unidades de cuidados intensivos en la Ciudad de México, las hospitalizaciones por violencia familiar contra las mujeres en México y la detección de tumores en la tortuga verde con aprendizaje automático.
+
+Los borradores aportan los primeros resultados sobre los factores de interés. En las ciudades endémicas, el grupo de observaciones con más casos de dengue tuvo también los valores más altos de temperatura y precipitación. En el país, la probabilidad de que el dengue invada un municipio disminuyó con la altitud. En la Zona Metropolitana de la Ciudad de México, las probabilidades de casos importados y de presencia de *Aedes aegypti* fueron mayores en las áreas con mejor accesibilidad. Además, 169 municipios fueron puntos calientes de dengue en los cuatro últimos brotes.
+
+El borrador sobre la predicción del dengue en ciudades endémicas es el avance del producto comprometido: relaciona los casos del brote de 2008–2009 dentro de las ciudades con variables climáticas, demográficas y antropogénicas. El paso siguiente es incorporar los brotes posteriores, para identificar los factores asociados a los focos donde la transmisión persiste.
